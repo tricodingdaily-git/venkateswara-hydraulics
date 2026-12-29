@@ -1,2 +1,2 @@
-:HL["/venkateswara-hydraulics-review-demo/_next/static/css/82b43b825effd24c.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":20,"slots":{"children":{"name":"capabilities","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"E1EV_ZV2fVtKAGc_TDo8W"}
+:HL["/venkateswara-hydraulics/_next/static/css/3c96d55be9c2ad42.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":20,"slots":{"children":{"name":"capabilities","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"qDAVGL9X9Zq2VrUWzpB1U"}
